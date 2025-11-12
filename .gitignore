@@ -1,0 +1,27 @@
+﻿.vs/
+.vscode
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+# Build results
+debug/
+[Dd]ebugPublic/
+release/
+Releases/
+x64/
+x86/
+build/
+bld/
+bin/
+obj/
+AccountAPI/bin/
+AccountAPI/obj/
+msbuild.log
+msbuild.err
+msbuild.wrn
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
